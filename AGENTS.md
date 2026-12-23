@@ -18,6 +18,8 @@
   - restarting the Storage Isolation server or force-stopping apps;
   - any write under `/data/adb` on a device;
   - deleting files or rewriting history.
+    One exception (owner, 2026-12-23: "加上例外"): merged, clean worktrees and their merged
+    branches, within the `worktree clean-up` line of the project profile, never forced.
 
   A connected device or a root shell is not permission.
 - Standing exception (owner, 2026-11-29): the Pixel 7 test phone on USB is treated
