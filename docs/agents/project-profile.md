@@ -31,6 +31,7 @@ verified: 2026-11-30 (8bcba1a, 2.2.0) · owner rules: AGENTS.md · status tokens
 
 ## Conventions
 - branches: base `main`, feature branches, the Isola control centre merges; English for code, comments, and docs (source: user-stated 2026-11-28; docs/plans/native-app-plan.md)
+- worktree clean-up: standing agreement — after integration, remove each merged, clean worktree with `git worktree remove` and its branch with `git branch -d`, never forced; keep and list a worktree with ignored files that aren't build output; build output: ask; space limit: not set (source: user-stated 2026-12-23)
 
 ## Locations
 - requirements: `docs/REQUIREMENTS.md`; design draft and rules: `design/DESIGN-DRAFT.md`; canvas sources: `design/artifact/project/` (source: docs/, design/)
